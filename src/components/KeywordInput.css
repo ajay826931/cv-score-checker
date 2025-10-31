@@ -1,0 +1,27 @@
+.keyword-input {
+  background: #0b1220;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+.keyword-input h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.keyword-input input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  background: #1e293b;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-top: 5px;
+}

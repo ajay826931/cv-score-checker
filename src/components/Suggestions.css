@@ -1,0 +1,39 @@
+.suggestions-card {
+  background: #0b1220;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+  margin-bottom: 1.5rem;
+}
+
+.suggestions-card h2 {
+  font-size: 1.2rem;
+  color: #fbbf24;
+  margin-bottom: 0.8rem;
+}
+
+.suggestions-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.suggestions-card li {
+  background: rgba(251, 191, 36, 0.08);
+  color: #fcd34d;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.suggestions-card.success {
+  background: #0b1220;
+  color: #10b981;
+  text-align: center;
+}
+
+.suggestions-card.success h2 {
+  color: #10b981;
+}

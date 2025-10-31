@@ -1,0 +1,67 @@
+.score-card {
+  background: #1f2937;
+  color: #e5e7eb;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.score-card:hover {
+  transform: translateY(-5px);
+}
+
+.score-circle {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 1.5rem auto;
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+  width: 150px;
+  height: 150px;
+}
+
+.progress-ring-bg {
+  fill: none;
+  stroke: #374151;
+}
+
+.progress-ring-fill {
+  fill: none;
+  stroke-linecap: round;
+  transition: stroke-dasharray 1s ease;
+}
+
+.score-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.score-breakdown {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.score-breakdown ul {
+  list-style: none;
+  padding: 0;
+}
+
+.score-breakdown li {
+  background: #374151;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
